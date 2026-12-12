@@ -5,8 +5,16 @@
     <link>https://djz2k.github.io/calvin-rss/feed.xml</link>
     <description>One Calvin &amp; Hobbes comic per day</description>
     <language>en-us</language>
-    <pubDate>Sat, 24 Jan 1987 00:00:00 GMT</pubDate>
-    <lastBuildDate>Sat, 24 Jan 1987 00:00:00 GMT</lastBuildDate>
+    <pubDate>Sun, 25 Jan 1987 00:00:00 GMT</pubDate>
+    <lastBuildDate>Sun, 25 Jan 1987 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Calvin and Hobbes – Sun, 25 Jan 1987 00:00:00 GMT</title>
+      <link>https://djz2k.github.io/calvin-rss/calvin-1987-01-25.html</link>
+      <guid>https://djz2k.github.io/calvin-rss/calvin-1987-01-25.html</guid>
+      <pubDate>Sun, 25 Jan 1987 00:00:00 GMT</pubDate>
+      <description>&lt;![CDATA[&lt;img src="https://picayune.uclick.com/comics/ch/1987/ch870125.gif" alt="Calvin and Hobbes comic" /&gt;]]&gt;</description>
+      <enclosure url="https://picayune.uclick.com/comics/ch/1987/ch870125.gif" type="image/gif" />
+    </item>
     <item>
       <title>Calvin and Hobbes – Sat, 24 Jan 1987 00:00:00 GMT</title>
       <link>https://djz2k.github.io/calvin-rss/calvin-1987-01-24.html</link>
@@ -398,14 +406,6 @@
       <pubDate>Sun, 07 Dec 1986 00:00:00 GMT</pubDate>
       <description>&lt;![CDATA[&lt;img src="https://picayune.uclick.com/comics/ch/1986/ch861207.gif" alt="Calvin and Hobbes comic" /&gt;]]&gt;</description>
       <enclosure url="https://picayune.uclick.com/comics/ch/1986/ch861207.gif" type="image/gif" />
-    </item>
-    <item>
-      <title>Calvin and Hobbes – Sat, 06 Dec 1986 00:00:00 GMT</title>
-      <link>https://djz2k.github.io/calvin-rss/calvin-1986-12-06.html</link>
-      <guid>https://djz2k.github.io/calvin-rss/calvin-1986-12-06.html</guid>
-      <pubDate>Sat, 06 Dec 1986 00:00:00 GMT</pubDate>
-      <description>&lt;![CDATA[&lt;img src="https://picayune.uclick.com/comics/ch/1986/ch861206.gif" alt="Calvin and Hobbes comic" /&gt;]]&gt;</description>
-      <enclosure url="https://picayune.uclick.com/comics/ch/1986/ch861206.gif" type="image/gif" />
     </item>
   </channel>
 </rss>
